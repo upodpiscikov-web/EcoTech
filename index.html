@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EcoTech Recycle – calculatoare recondiționate cu garanție</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%231f6b3a'/><rect x='30' y='33' width='40' height='28' rx='3' fill='none' stroke='white' stroke-width='6'/></svg>">
+<style>
+:root{--bg:#edf1ec;--card:#fbfcfa;--ink:#14231b;--mute:#52625a;--line:#cbd6cd;--green:#1f6b3a;--green2:#d7ebdc;--tag:#f2c230;--onGreen:#fff;--shadow:0 1px 0 rgba(20,35,27,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1a14;--card:#16251d;--ink:#e8f0ea;--mute:#9bb0a3;--line:#2b4034;--green:#6fcf8f;--green2:#1d3a28;--onGreen:#0f1a14;--shadow:none}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--tag);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;text-decoration:none}
+.nav{margin-left:auto;display:flex;gap:18px;align-items:center}
+.nav a{text-decoration:none;color:var(--mute);font-size:15px}
+.nav a:hover{color:var(--ink)}
+.cartbtn{background:var(--green);color:var(--onGreen);border:0;border-radius:999px;padding:8px 16px;font-weight:600}
+.cartbtn b{background:var(--tag);color:#14231b;border-radius:999px;padding:0 8px;margin-left:6px}
+.hero{padding:56px 0 36px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}
+.hero p{font-size:18px;color:var(--mute);max-width:52ch;margin:0 0 22px}
+.btn{display:inline-block;background:var(--green);color:var(--onGreen);border:0;border-radius:8px;padding:12px 20px;font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:8px}
+.passport{background:var(--card);border:1.5px dashed var(--green);border-radius:14px;padding:20px 22px;position:relative}
+.passport h2{margin:0 0 12px;font-size:16px}
+.passport ol{margin:0;padding:0;list-style:none;counter-reset:s}
+.passport li{counter-increment:s;display:flex;gap:12px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.passport li:first-child{border-top:0}
+.passport li:before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;background:var(--green);color:var(--onGreen);font-weight:700;font-size:13px;display:grid;place-items:center}
+.passport small{display:block;color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:44px}
+.facts div{padding:14px 18px;border-left:1px solid var(--line);font-size:14px;color:var(--mute)}
+.facts div:first-child{border-left:0}
+.facts b{display:block;color:var(--ink);font-size:16px}
+.shop h2,.sec h2{font-size:28px;margin:0 0 6px;letter-spacing:-.01em}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 22px}
+.chip{background:transparent;border:1.5px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools input,.tools select,form input,form select,form textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:9px 12px;width:100%}
+.tools input{max-width:260px;margin-left:auto}
+.tools select{width:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.tag{background:var(--card);border:1px solid var(--line);border-radius:6px 6px 14px 14px;box-shadow:var(--shadow);display:flex;flex-direction:column;position:relative;overflow:hidden}
+.tag:before{content:"";position:absolute;top:10px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--bg);border:1.5px solid var(--line)}
+.tag .top{display:flex;justify-content:space-between;align-items:center;padding:10px 14px 0;font:12px ui-monospace,Consolas,monospace;color:var(--mute)}
+.grade{background:var(--tag);color:#14231b;font:700 12px "Segoe UI",sans-serif;border-radius:4px;padding:1px 8px}
+.art{height:130px;display:grid;place-items:center;color:var(--green);margin-top:6px}
+.art svg{width:96px;height:96px}
+.tag .body{padding:0 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1;border-top:1px dashed var(--line);padding-top:12px}
+.tag h3{font-size:17px;margin:0;line-height:1.25}
+.spec{color:var(--mute);font-size:14px;margin:0;flex:1}
+.buy{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.price{font-size:22px;font-weight:700}
+.price small{font-size:13px;font-weight:400;color:var(--mute)}
+.add{background:var(--green);color:var(--onGreen);border:0;border-radius:8px;padding:8px 14px;font-weight:600}
+.empty{padding:40px;text-align:center;color:var(--mute);border:1.5px dashed var(--line);border-radius:12px;grid-column:1/-1}
+.sec{padding:56px 0 0}
+.band{background:var(--green);color:var(--onGreen);border-radius:16px;padding:32px;display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center}
+.band h2{margin:0 0 8px}
+.band p{margin:0;opacity:.92}
+.band ul{margin:0;padding-left:18px}
+.promos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.promos div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.promos b{display:block;margin-bottom:4px}
+.promos code{background:var(--green2);padding:1px 8px;border-radius:4px;font-weight:700}
+footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+dialog{border:0;border-radius:14px;background:var(--bg);color:var(--ink);padding:0;max-width:520px;width:calc(100% - 24px)}
+dialog::backdrop{background:rgba(10,20,14,.55)}
+.dlg{padding:22px}
+.dlg h2{margin:0 0 14px;font-size:22px}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:10px 0;border-top:1px solid var(--line);align-items:center}
+.row small{color:var(--mute)}
+.qty{display:inline-flex;align-items:center;gap:6px;margin-top:4px}
+.qty button{width:28px;height:28px;border-radius:6px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.rm{background:none;border:0;color:var(--mute);text-decoration:underline;font-size:13px;margin-left:8px}
+.sum{border-top:2px solid var(--ink);margin-top:6px;padding-top:10px}
+.sum div{display:flex;justify-content:space-between;padding:2px 0}
+.sum .tot{font-size:20px;font-weight:700}
+.promo{display:flex;gap:8px;margin:12px 0}
+.msg{font-size:14px;color:var(--mute);min-height:20px}
+form label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+.acts{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+.acts .btn.alt{margin:0}
+.ok{background:var(--green2);border-radius:10px;padding:14px;margin-top:12px}
+.sr{position:absolute;left:-9999px}
+@media(max-width:820px){.hero,.band{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}.promos{grid-template-columns:1fr}.nav a{display:none}.tools input{max-width:none;margin:0;width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#top" aria-label="EcoTech Recycle">
+<svg width="32" height="32" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#1f6b3a"/><rect x="30" y="34" width="40" height="27" rx="3" fill="none" stroke="#fff" stroke-width="5"/><path d="M38 70h24" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>
+EcoTech Recycle</a>
+<nav class="nav"><a href="#produse">Produse</a><a href="#preda">Predă tehnica veche</a><a href="#oferte">Reduceri</a><button class="cartbtn" id="openCart">Coș<b id="count">0</b></button></nav>
+</div></header>
+
+<main id="top" class="wrap">
+<section class="hero">
+<div>
+<h1>Calculatoare folosite, verificate și garantate 12 luni.</h1>
+<p>Colectăm tehnica veche de la firme, școli și familii, o curățăm, o reparăm și o vindem cu 40–50% mai ieftin decât una nouă. Ce nu mai merge ajunge la reciclatori autorizați.</p>
+<a class="btn" href="#produse">Vezi calculatoarele</a><a class="btn alt" href="#preda">Predă un calculator vechi</a>
+</div>
+<aside class="passport" aria-label="Cum verificăm fiecare aparat">
+<h2>Fiecare aparat trece prin 4 pași înainte de vânzare</h2>
+<ol>
+<li><span><b>Diagnostic</b><small>procesor, memorie, disc, baterie, ecran</small></span></li>
+<li><span><b>Datele vechi sunt șterse</b><small>suprascriere completă sau distrugerea discului</small></span></li>
+<li><span><b>Recondiționare</b><small>SSD nou, pastă termică, curățare, sistem de operare</small></span></li>
+<li><span><b>Test de 24 de ore</b><small>apoi clasa A sau B și garanție de 12 luni</small></span></li>
+</ol>
+</aside>
+</section>
+
+<div class="facts">
+<div><b>Garanție 12 luni</b>la toate calculatoarele</div>
+<div><b>Test 24 h</b>înainte de vânzare</div>
+<div><b>Preț cu TVA</b>fix, fără surprize</div>
+<div><b>Showroom Ciocana</b>testezi pe loc</div>
+</div>
+
+<section class="shop" id="produse">
+<h2>Produse</h2>
+<p class="msg" style="margin:0">Prețurile includ TVA 20%. Fiecare aparat are numărul lui de inventar.</p>
+<div class="tools" role="group" aria-label="Filtre">
+<span id="chips"></span>
+<select id="sort" aria-label="Sortare"><option value="">Sortare implicită</option><option value="a">Preț crescător</option><option value="d">Preț descrescător</option></select>
+<label class="sr" for="q">Caută</label><input id="q" type="search" placeholder="Caută: Dell, ThinkPad, SSD…">
+</div>
+<div class="grid" id="grid" aria-live="polite"></div>
+</section>
+
+<section class="sec" id="preda">
+<div class="band">
+<div>
+<h2>Ai calculatoare vechi? Le preluăm gratuit.</h2>
+<p>Ridicăm echipamentele de la firme și instituții în 24–48 de ore (de la 5 unități, gratuit). Datele de pe discuri sunt șterse, iar firmele primesc certificat de ștergere.</p>
+</div>
+<ul><li>Persoane fizice: le aduci la showroom sau comanzi ridicarea</li><li>Firme și școli: contract de preluare</li><li>Elevii care aduc calculatorul vechi primesc reducere</li><li>Ce nu se repară se predă reciclatorilor autorizați</li></ul>
+</div>
+</section>
+
+<section class="sec" id="oferte">
+<h2>Reduceri</h2>
+<div class="promos" style="margin-top:14px">
+<div><b>Adu calculatorul vechi</b>Elevii care predau un calculator vechi primesc 10% reducere. Cod: <code>ELEV10</code></div>
+<div><b>Adu un prieten</b>200 lei reducere la comenzile de peste 3 000 lei. Cod: <code>PRIETEN200</code></div>
+<div><b>Kit Calculator pentru elev</b>PC, monitor, tastatură și mouse la 3 900 lei, gata de școală.</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div><b>SRL „EcoTech Recycle”</b><br>str. Ginta Latina, sec. Ciocana, Chișinău<br>Luni–vineri 09:00–18:00, sâmbătă 10:00–15:00</div>
+<div>Telefon: <span class="cfgTel"></span><br>E-mail: <span class="cfgMail"></span></div>
+<div>Colectăm · Recondiționăm · Reciclăm</div>
+</div></footer>
+
+<dialog id="cart"><div class="dlg" id="cartBody"></div></dialog>
+
+<script>
+const CONFIG={email:"comenzi@ecotech-recycle.md",tel:"+373 000 00 000",delivery:{pickup:["Ridicare din showroom (Ciocana)",0],chisinau:["Livrare în Chișinău",100],country:["Curier în țară",150]}};
+const CATS={all:"Toate",laptop:"Laptopuri",desktop:"PC-uri",monitor:"Monitoare",kit:"Kit pentru elev",part:"Componente",service:"Servicii"};
+const P=[
+{id:"L1",c:"laptop",n:"Dell Latitude 5490",s:"14″, Core i5-8350U, 16 GB RAM, SSD nou 256 GB",p:4200,g:"A"},
+{id:"L2",c:"laptop",n:"HP EliteBook 840 G5",s:"14″, Core i5-8250U, 8 GB RAM, SSD nou 256 GB",p:3900,g:"B"},
+{id:"L3",c:"laptop",n:"Lenovo ThinkPad T480",s:"14″, Core i5-8350U, 16 GB RAM, SSD nou 512 GB",p:4900,g:"A"},
+{id:"L4",c:"laptop",n:"Dell Latitude 7490",s:"14″, Core i7-8650U, 16 GB RAM, SSD nou 512 GB",p:6200,g:"A"},
+{id:"D1",c:"desktop",n:"Dell OptiPlex 7050 SFF",s:"Core i5-7500, 8 GB RAM, SSD nou 240 GB, Windows 10",p:3200,g:"A"},
+{id:"D2",c:"desktop",n:"HP ProDesk 600 G3",s:"Core i3-7100, 8 GB RAM, SSD nou 240 GB",p:2700,g:"B"},
+{id:"D3",c:"desktop",n:"Lenovo ThinkCentre M720",s:"Core i5-8400, 16 GB RAM, SSD nou 512 GB",p:3900,g:"A"},
+{id:"M1",c:"monitor",n:"Dell P2219H 22″",s:"Full HD, IPS, HDMI/DisplayPort",p:1100,g:"A"},
+{id:"M2",c:"monitor",n:"HP EliteDisplay 24″",s:"Full HD, IPS, reglabil pe înălțime",p:1300,g:"B"},
+{id:"M3",c:"monitor",n:"Dell 27″ QHD",s:"2560×1440, IPS, DisplayPort",p:1800,g:"A"},
+{id:"K1",c:"kit",n:"Kit „Calculator pentru elev”",s:"PC recondiționat + monitor 19–22″ + tastatură + mouse",p:3900,g:"A"},
+{id:"C1",c:"part",n:"SSD 480 GB",s:"2,5″ SATA, nou, garanție 12 luni",p:700,g:"N"},
+{id:"C2",c:"part",n:"Memorie RAM 8 GB DDR4",s:"Pentru laptop sau PC, testată",p:400,g:"A"},
+{id:"C3",c:"part",n:"Baterie laptop",s:"Pentru modelele din magazin; întreabă compatibilitatea",p:650,g:"N"},
+{id:"S1",c:"service",n:"Ștergere securizată + certificat",s:"Preț pe disc. Certificat cu numerele de serie",p:50,g:"S",u:"/disc"},
+{id:"S2",c:"service",n:"Ridicarea echipamentelor",s:"Sub 5 unități. De la 5 unități este gratuit, cere ofertă",p:150,g:"S",u:"/cursă"}
+];
+const ICON={laptop:'<path d="M20 28h56v34H20zM10 68h76l-6 8H16z"/>',desktop:'<path d="M26 12h44v72H26zM34 24h28M34 34h28M48 70h.1"/>',monitor:'<path d="M12 18h72v44H12zM38 78h20M48 62v16"/>',kit:'<path d="M10 14h50v34H10zM28 56h14M35 48v8M56 62h30v20H56z"/>',part:'<path d="M18 30h60v36H18zM28 40h8v16h-8zM44 40h8v16h-8zM60 40h8v16h-8zM28 66v8M44 66v8M60 66v8"/>',service:'<path d="M48 14l30 12v22c0 18-12 28-30 36-18-8-30-18-30-36V26zM36 48l9 9 16-18"/>'};
+const $=s=>document.querySelector(s),money=n=>n.toLocaleString("ro-RO")+" lei";
+let cat="all",cart={},promo="",ship="pickup";
+try{cart=JSON.parse(localStorage.getItem("etr_cart")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("etr_cart",JSON.stringify(cart))}catch(e){}};
+document.querySelectorAll(".cfgTel").forEach(e=>e.textContent=CONFIG.tel);
+document.querySelectorAll(".cfgMail").forEach(e=>e.textContent=CONFIG.email);
+$("#chips").innerHTML=Object.entries(CATS).map(([k,v])=>`<button class="chip" data-c="${k}" aria-pressed="${k==="all"}">${v}</button>`).join(" ");
+function render(){
+let l=P.filter(p=>(cat==="all"||p.c===cat)&&(p.n+" "+p.s).toLowerCase().includes($("#q").value.toLowerCase().trim()));
+const so=$("#sort").value;if(so)l.sort((a,b)=>so==="a"?a.p-b.p:b.p-a.p);
+$("#grid").innerHTML=l.length?l.map(p=>`<article class="tag"><div class="top"><span>ETR-${p.id}</span><span class="grade" title="${p.g==="N"?"Nou":p.g==="S"?"Serviciu":"Clasa "+p.g}">${p.g==="N"?"Nou":p.g==="S"?"Serviciu":"Clasa "+p.g}</span></div><div class="art"><svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ICON[p.c]}</svg></div><div class="body"><h3>${p.n}</h3><p class="spec">${p.s}</p><div class="buy"><span class="price">${money(p.p)}<small>${p.u||""}</small></span><button class="add" data-id="${p.id}" aria-label="Adaugă în coș: ${p.n}">Adaugă</button></div></div></article>`).join(""):'<div class="empty">Nu am găsit nimic pentru căutarea ta. Încearcă alt cuvânt sau alege „Toate”.</div>';
+}
+function totals(){
+let sub=0,disc=0;const items=Object.entries(cart).map(([id,q])=>({p:P.find(x=>x.id===id),q})).filter(x=>x.p);
+items.forEach(x=>sub+=x.p.p*x.q);
+const goods=items.filter(x=>x.p.c!=="service").reduce((a,x)=>a+x.p.p*x.q,0);
+if(promo==="ELEV10")disc=Math.round(goods*.1);
+if(promo==="PRIETEN200"&&sub>=3000)disc=200;
+const sh=items.length?CONFIG.delivery[ship][1]:0;
+return{items,sub,disc,sh,tot:sub-disc+sh};
+}
+function count(){$("#count").textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
+function drawCart(done){
+const t=totals(),b=$("#cartBody");
+if(done){b.innerHTML=`<h2>Comanda ${done} a fost pregătită</h2><div class="ok">Dacă programul de e-mail nu s-a deschis, scrie-ne la <b>${CONFIG.email}</b> sau sună la <b>${CONFIG.tel}</b> și indică numărul comenzii. Te contactăm pentru confirmare. Plata se face la ridicare sau la livrare.</div><div class="acts"><button class="btn" id="closeCart">Închide</button></div>`;return}
+if(!t.items.length){b.innerHTML='<h2>Coșul tău</h2><div class="empty">Coșul este gol. Alege un calculator din catalog.</div><div class="acts"><button class="btn" id="closeCart">Înapoi la produse</button></div>';return}
+b.innerHTML=`<h2>Coșul tău</h2>${t.items.map(x=>`<div class="row"><div><b>${x.p.n}</b><br><small>${money(x.p.p)}${x.p.u||""}</small><div class="qty"><button data-d="-1" data-id="${x.p.id}" aria-label="Scade">−</button><span>${x.q}</span><button data-d="1" data-id="${x.p.id}" aria-label="Crește">+</button><button class="rm" data-id="${x.p.id}">Șterge</button></div></div><b>${money(x.p.p*x.q)}</b></div>`).join("")}
+<div class="promo"><input id="code" placeholder="Cod de reducere" value="${promo}" aria-label="Cod de reducere"><button class="btn alt" id="applyCode" style="margin:0">Aplică</button></div><p class="msg" id="pm"></p>
+<form id="f"><label for="ship">Primire</label><select id="ship">${Object.entries(CONFIG.delivery).map(([k,v])=>`<option value="${k}" ${k===ship?"selected":""}>${v[0]}${v[1]?" – "+v[1]+" lei":" – gratuit"}</option>`).join("")}</select>
+<div class="sum"><div><span>Produse</span><span>${money(t.sub)}</span></div>${t.disc?`<div><span>Reducere</span><span>−${money(t.disc)}</span></div>`:""}<div><span>Primire</span><span>${t.sh?money(t.sh):"gratuit"}</span></div><div class="tot"><span>Total (cu TVA)</span><span>${money(t.tot)}</span></div></div>
+<label for="nm">Nume și prenume</label><input id="nm" required autocomplete="name">
+<label for="ph">Telefon</label><input id="ph" type="tel" required autocomplete="tel" placeholder="+373 …">
+<label for="em">E-mail (opțional)</label><input id="em" type="email" autocomplete="email">
+<label for="ad">Adresa de livrare</label><input id="ad" autocomplete="street-address" ${ship==="pickup"?"":"required"} placeholder="${ship==="pickup"?"Nu este necesară la ridicare":"Oraș, stradă, număr"}">
+<label for="nt">Observații</label><textarea id="nt" rows="2"></textarea>
+<p class="msg">Datele tale se folosesc doar pentru această comandă și pentru garanție.</p>
+<div class="acts"><button type="button" class="btn alt" id="closeCart">Continuă cumpărăturile</button><button class="btn" type="submit">Trimite comanda</button></div></form>`;
+}
+function order(e){
+e.preventDefault();const t=totals(),no="ETR-"+Date.now().toString().slice(-6);
+const body=`Comanda ${no}\n\n`+t.items.map(x=>`${x.q} × ${x.p.n} – ${money(x.p.p*x.q)}`).join("\n")+`\n\nProduse: ${money(t.sub)}\nReducere: ${money(t.disc)}\nPrimire: ${CONFIG.delivery[ship][0]} (${money(t.sh)})\nTotal: ${money(t.tot)}\n\nNume: ${$("#nm").value}\nTelefon: ${$("#ph").value}\nE-mail: ${$("#em").value}\nAdresa: ${$("#ad").value}\nObservații: ${$("#nt").value}`;
+location.href="mailto:"+CONFIG.email+"?subject="+encodeURIComponent("Comandă "+no)+"&body="+encodeURIComponent(body);
+cart={};promo="";save();count();drawCart(no);
+}
+document.addEventListener("click",e=>{
+const t=e.target;
+if(t.dataset.c){cat=t.dataset.c;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===t));render()}
+if(t.classList.contains("add")){cart[t.dataset.id]=(cart[t.dataset.id]||0)+1;save();count();t.textContent="Adăugat";setTimeout(()=>t.textContent="Adaugă",900)}
+if(t.id==="openCart"){drawCart();$("#cart").showModal()}
+if(t.id==="closeCart")$("#cart").close();
+if(t.dataset.d){cart[t.dataset.id]+=+t.dataset.d;if(cart[t.dataset.id]<1)delete cart[t.dataset.id];save();count();drawCart()}
+if(t.classList.contains("rm")){delete cart[t.dataset.id];save();count();drawCart()}
+if(t.id==="applyCode"){const c=$("#code").value.trim().toUpperCase();promo=["ELEV10","PRIETEN200"].includes(c)?c:"";drawCart();$("#pm").textContent=promo?(totals().disc?"Codul a fost aplicat.":"Codul este valid, dar nu se aplică acestei comenzi (PRIETEN200 cere minimum 3 000 lei)."):(c?"Cod necunoscut. Verifică și încearcă din nou.":"")}
+});
+document.addEventListener("change",e=>{if(e.target.id==="ship"){ship=e.target.value;drawCart()}});
+document.addEventListener("submit",e=>{if(e.target.id==="f")order(e)});
+$("#q").addEventListener("input",render);$("#sort").addEventListener("change",render);
+$("#cart").addEventListener("click",e=>{if(e.target===$("#cart"))$("#cart").close()});
+render();count();
+</script>
+</body>
+</html>
